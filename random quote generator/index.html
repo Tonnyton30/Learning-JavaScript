@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote Generator</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HTML: laman ng page ===== -->
+  <main class="card">
+    <h1>✨ Quote Generator</h1>
+
+    <div class="filters">
+      <button class="active" data-category="all">Lahat</button>
+      <button data-category="tl">Tagalog</button>
+      <button data-category="en">English</button>
+    </div>
+
+    <div class="quote-box" id="quoteBox" aria-live="polite">
+      <p id="quote"></p>
+      <p id="author"></p>
+    </div>
+
+    <div class="actions">
+      <button class="primary" id="newBtn">Bagong Quote</button>
+      <button id="copyBtn">Kopyahin</button>
+    </div>
+
+    <p id="status" role="status"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
